@@ -1,0 +1,34 @@
+# Core
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic==2.10.4
+pydantic-settings==2.7.1
+
+# Database
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+alembic==1.14.1
+
+# Redis
+redis[hiredis]==5.2.1
+
+# Task Queue
+arq==0.26.1
+
+# HTTP Client
+httpx==0.28.1
+
+# Metrics
+prometheus-client==0.21.1
+
+# Logging
+structlog==24.4.0
+
+# Security
+python-multipart==0.0.20
+
+# Fal.ai
+fal-client==0.5.9
+
+# Utils
+uuid7==0.1.0
